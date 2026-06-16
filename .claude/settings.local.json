@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\User\\\\StudioProjects\\\\RetailDemo\" -Force -Directory | Where-Object { $_.Name -eq \".git\" } | Select-Object FullName; Write-Output \"---submodules/nested .git---\"; Get-ChildItem -Path \"C:\\\\Users\\\\User\\\\StudioProjects\\\\RetailDemo\" -Recurse -Force -Directory -Filter \".git\" -ErrorAction SilentlyContinue | Select-Object FullName)"
+    ]
+  }
+}
